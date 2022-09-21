@@ -10,3 +10,7 @@
 || desc | 
 |5| [An Investigation on Wannacry Ransomware and its Detection](https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/iscc/2018/08538354/17D45Xq6dBp)  | 
 || desc  | 
+|6| [Ransomware Revealed: A Beginner’s Guide to Protecting and Recovering from Ransomware Attacks](https://learning.oreilly.com/library/view/ransomware-revealed-a/9781484242551/)  | 
+|| desc  | 
+|7| [Ransomware: Defending against digital extortion](https://learning.oreilly.com/library/view/ransomware/9781491967874/)  | 
+|| desc  | 
