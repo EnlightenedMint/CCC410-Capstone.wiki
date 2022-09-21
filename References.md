@@ -2,7 +2,7 @@
 | ------------- | ------------- |
 |1| [A Survey on Ransomware: Evolution, Taxonomy, and Defense Solutions](https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3514229#d26215595e1)  |
 || Test | 
-|2| Content Cell  | 
+|2| [Ransomware: stages, detection and evasion](https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/icsecs-icocsim/2021/140700a227/1wYlvtKgx20)  | 
 || Content Cell  | 
 |3| Content Cell  | 
 || Content Cell  | 
